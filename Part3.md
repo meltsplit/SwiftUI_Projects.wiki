@@ -58,6 +58,14 @@
 - 프로퍼티래퍼로 이미 View+ViewModel의 역할을 하기에 데이터 바인딩 관점 보단 비즈니스로직 분리 및 상태관리에 집중하자.
 
 # Ch 2
+### Text
+- font
+- bold
+- lineLimit
+- foregroundColor
+- background
+- strikethrough : ~찍찍~
+- monospaced : 모든 문자가 동일한 가로폭 통일
 # Ch 3
 # Ch 4
 # Ch 5
